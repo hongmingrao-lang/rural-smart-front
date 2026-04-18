@@ -1,0 +1,1 @@
+import{r as t}from"./request-HqEqfJvt.js";const u={login(r){return t.post("/auth/login",r)},logout(){return t.post("/auth/logout")},getCurrentUser(){return t.get("/auth/current")},register(r){return t.post("/auth/register",r)}};export{u as a};
